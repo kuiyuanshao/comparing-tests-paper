@@ -1,0 +1,6 @@
+**/data/populations/
+**/data/samples/
+**/simulations/
+.Rhistory
+.RData
+.Rproj.user/

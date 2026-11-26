@@ -1,6 +1,9 @@
-**/data/populations/
-**/data/samples/
-**/simulations/
+**/data/True/
+**/data/Sample/
+**/simulations/*
+!**/simulations/results/
+*.log
+*.out
 .Rhistory
 .RData
 .Rproj.user/

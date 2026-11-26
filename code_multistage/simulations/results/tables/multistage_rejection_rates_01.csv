@@ -1,0 +1,177 @@
+"Scenario","Outcome Distribution","q","Reference Distribution","Test","N","Rej_01","Rate_01","MCSE_01"
+"popu1_df25","Binomial","1 term","C","Likelihood ratio",1000,15,0.015,0.00384382621875651
+"popu1_df25","Binomial","1 term","C","Quasi-score",1000,15,0.015,0.00384382621875651
+"popu1_df25","Binomial","1 term","C","Wald",1000,15,0.015,0.00384382621875651
+"popu1_df25","Binomial","1 term","C","Working Wald",1000,15,0.015,0.00384382621875651
+"popu1_df25","Binomial","1 term","C","Working score",1000,13,0.013,0.00358203852575597
+"popu1_df25","Binomial","1 term","F","Adjusted Wald",1000,12,0.012,0.00344325427466517
+"popu1_df25","Binomial","1 term","F","Likelihood ratio",1000,8,0.008,0.00281709069786544
+"popu1_df25","Binomial","1 term","F","Quasi-score",1000,4,0.004,0.00199599599197994
+"popu1_df25","Binomial","1 term","F","Wald",1000,8,0.008,0.00281709069786544
+"popu1_df25","Binomial","1 term","F","Working Wald",1000,8,0.008,0.00281709069786544
+"popu1_df25","Binomial","1 term","F","Working score",1000,4,0.004,0.00199599599197994
+"popu1_df25","Binomial","5 terms","C","Likelihood ratio",1000,11,0.011,0.00329833291224521
+"popu1_df25","Binomial","5 terms","C","Quasi-score",1000,72,0.072,0.00817410545564467
+"popu1_df25","Binomial","5 terms","C","Wald",1000,75,0.075,0.00832916562447884
+"popu1_df25","Binomial","5 terms","C","Working Wald",1000,11,0.011,0.00329833291224521
+"popu1_df25","Binomial","5 terms","C","Working score",1000,10,0.01,0.00314642654451045
+"popu1_df25","Binomial","5 terms","F","Adjusted Wald",1000,17,0.017,0.00408790900094413
+"popu1_df25","Binomial","5 terms","F","Likelihood ratio",1000,2,0.002,0.00141279864099595
+"popu1_df25","Binomial","5 terms","F","Quasi-score",1000,17,0.017,0.00408790900094413
+"popu1_df25","Binomial","5 terms","F","Wald",1000,18,0.018,0.00420428352992516
+"popu1_df25","Binomial","5 terms","F","Working Wald",1000,2,0.002,0.00141279864099595
+"popu1_df25","Binomial","5 terms","F","Working score",1000,2,0.002,0.00141279864099595
+"popu1_df25","Poisson","1 term","C","Likelihood ratio",1000,21,0.021,0.00453420334788814
+"popu1_df25","Poisson","1 term","C","Quasi-score",1000,16,0.016,0.00396787096564392
+"popu1_df25","Poisson","1 term","C","Wald",1000,21,0.021,0.00453420334788814
+"popu1_df25","Poisson","1 term","C","Working Wald",1000,20,0.02,0.00442718872423573
+"popu1_df25","Poisson","1 term","C","Working score",1000,16,0.016,0.00396787096564392
+"popu1_df25","Poisson","1 term","F","Adjusted Wald",1000,15,0.015,0.00384382621875651
+"popu1_df25","Poisson","1 term","F","Likelihood ratio",1000,11,0.011,0.00329833291224521
+"popu1_df25","Poisson","1 term","F","Quasi-score",1000,6,0.006,0.00244213021765835
+"popu1_df25","Poisson","1 term","F","Wald",1000,13,0.013,0.00358203852575597
+"popu1_df25","Poisson","1 term","F","Working Wald",1000,11,0.011,0.00329833291224521
+"popu1_df25","Poisson","1 term","F","Working score",1000,6,0.006,0.00244213021765835
+"popu1_df25","Poisson","5 terms","C","Likelihood ratio",1000,13,0.013,0.00358203852575597
+"popu1_df25","Poisson","5 terms","C","Quasi-score",1000,66,0.066,0.00785136930732468
+"popu1_df25","Poisson","5 terms","C","Wald",1000,87,0.087,0.00891240708226459
+"popu1_df25","Poisson","5 terms","C","Working Wald",1000,13,0.013,0.00358203852575597
+"popu1_df25","Poisson","5 terms","C","Working score",1000,9,0.009,0.00298646948753876
+"popu1_df25","Poisson","5 terms","F","Adjusted Wald",1000,11,0.011,0.00329833291224521
+"popu1_df25","Poisson","5 terms","F","Likelihood ratio",1000,2,0.002,0.00141279864099595
+"popu1_df25","Poisson","5 terms","F","Quasi-score",1000,12,0.012,0.00344325427466517
+"popu1_df25","Poisson","5 terms","F","Wald",1000,17,0.017,0.00408790900094413
+"popu1_df25","Poisson","5 terms","F","Working Wald",1000,2,0.002,0.00141279864099595
+"popu1_df25","Poisson","5 terms","F","Working score",1000,2,0.002,0.00141279864099595
+"popu1_df35","Binomial","1 term","C","Likelihood ratio",1000,9,0.009,0.00298646948753876
+"popu1_df35","Binomial","1 term","C","Quasi-score",1000,8,0.008,0.00281709069786544
+"popu1_df35","Binomial","1 term","C","Wald",1000,9,0.009,0.00298646948753876
+"popu1_df35","Binomial","1 term","C","Working Wald",1000,8,0.008,0.00281709069786544
+"popu1_df35","Binomial","1 term","C","Working score",1000,8,0.008,0.00281709069786544
+"popu1_df35","Binomial","1 term","F","Adjusted Wald",1000,7,0.007,0.00263647491928143
+"popu1_df35","Binomial","1 term","F","Likelihood ratio",1000,6,0.006,0.00244213021765835
+"popu1_df35","Binomial","1 term","F","Quasi-score",1000,5,0.005,0.00223047080231955
+"popu1_df35","Binomial","1 term","F","Wald",1000,7,0.007,0.00263647491928143
+"popu1_df35","Binomial","1 term","F","Working Wald",1000,6,0.006,0.00244213021765835
+"popu1_df35","Binomial","1 term","F","Working score",1000,4,0.004,0.00199599599197994
+"popu1_df35","Binomial","5 terms","C","Likelihood ratio",1000,10,0.01,0.00314642654451045
+"popu1_df35","Binomial","5 terms","C","Quasi-score",1000,51,0.051,0.00695693898205238
+"popu1_df35","Binomial","5 terms","C","Wald",1000,52,0.052,0.00702111102319284
+"popu1_df35","Binomial","5 terms","C","Working Wald",1000,10,0.01,0.00314642654451045
+"popu1_df35","Binomial","5 terms","C","Working score",1000,8,0.008,0.00281709069786544
+"popu1_df35","Binomial","5 terms","F","Adjusted Wald",1000,7,0.007,0.00263647491928143
+"popu1_df35","Binomial","5 terms","F","Likelihood ratio",1000,1,0.001,0.000999499874937461
+"popu1_df35","Binomial","5 terms","F","Quasi-score",1000,14,0.014,0.00371537346709587
+"popu1_df35","Binomial","5 terms","F","Wald",1000,17,0.017,0.00408790900094413
+"popu1_df35","Binomial","5 terms","F","Working Wald",1000,1,0.001,0.000999499874937461
+"popu1_df35","Binomial","5 terms","F","Working score",1000,1,0.001,0.000999499874937461
+"popu1_df35","Poisson","1 term","C","Likelihood ratio",1000,16,0.016,0.00396787096564392
+"popu1_df35","Poisson","1 term","C","Quasi-score",1000,15,0.015,0.00384382621875651
+"popu1_df35","Poisson","1 term","C","Wald",1000,17,0.017,0.00408790900094413
+"popu1_df35","Poisson","1 term","C","Working Wald",1000,16,0.016,0.00396787096564392
+"popu1_df35","Poisson","1 term","C","Working score",1000,14,0.014,0.00371537346709587
+"popu1_df35","Poisson","1 term","F","Adjusted Wald",1000,12,0.012,0.00344325427466517
+"popu1_df35","Poisson","1 term","F","Likelihood ratio",1000,11,0.011,0.00329833291224521
+"popu1_df35","Poisson","1 term","F","Quasi-score",1000,12,0.012,0.00344325427466517
+"popu1_df35","Poisson","1 term","F","Wald",1000,12,0.012,0.00344325427466517
+"popu1_df35","Poisson","1 term","F","Working Wald",1000,11,0.011,0.00329833291224521
+"popu1_df35","Poisson","1 term","F","Working score",1000,11,0.011,0.00329833291224521
+"popu1_df35","Poisson","5 terms","C","Likelihood ratio",1000,16,0.016,0.00396787096564392
+"popu1_df35","Poisson","5 terms","C","Quasi-score",1000,35,0.035,0.00581162627841812
+"popu1_df35","Poisson","5 terms","C","Wald",1000,42,0.042,0.00634318531969546
+"popu1_df35","Poisson","5 terms","C","Working Wald",1000,16,0.016,0.00396787096564392
+"popu1_df35","Poisson","5 terms","C","Working score",1000,14,0.014,0.00371537346709587
+"popu1_df35","Poisson","5 terms","F","Adjusted Wald",1000,10,0.01,0.00314642654451045
+"popu1_df35","Poisson","5 terms","F","Likelihood ratio",1000,7,0.007,0.00263647491928143
+"popu1_df35","Poisson","5 terms","F","Quasi-score",1000,12,0.012,0.00344325427466517
+"popu1_df35","Poisson","5 terms","F","Wald",1000,16,0.016,0.00396787096564392
+"popu1_df35","Poisson","5 terms","F","Working Wald",1000,7,0.007,0.00263647491928143
+"popu1_df35","Poisson","5 terms","F","Working score",1000,6,0.006,0.00244213021765835
+"popu2_df25","Binomial","1 term","C","Likelihood ratio",1000,22,0.022,0.00463853425124791
+"popu2_df25","Binomial","1 term","C","Quasi-score",1000,19,0.019,0.00431729081716764
+"popu2_df25","Binomial","1 term","C","Wald",1000,22,0.022,0.00463853425124791
+"popu2_df25","Binomial","1 term","C","Working Wald",1000,22,0.022,0.00463853425124791
+"popu2_df25","Binomial","1 term","C","Working score",1000,18,0.018,0.00420428352992516
+"popu2_df25","Binomial","1 term","F","Adjusted Wald",1000,14,0.014,0.00371537346709587
+"popu2_df25","Binomial","1 term","F","Likelihood ratio",1000,9,0.009,0.00298646948753876
+"popu2_df25","Binomial","1 term","F","Quasi-score",1000,7,0.007,0.00263647491928143
+"popu2_df25","Binomial","1 term","F","Wald",1000,9,0.009,0.00298646948753876
+"popu2_df25","Binomial","1 term","F","Working Wald",1000,9,0.009,0.00298646948753876
+"popu2_df25","Binomial","1 term","F","Working score",1000,6,0.006,0.00244213021765835
+"popu2_df25","Binomial","5 terms","C","Likelihood ratio",1000,9,0.009,0.00298646948753876
+"popu2_df25","Binomial","5 terms","C","Quasi-score",1000,69,0.069,0.00801492358042171
+"popu2_df25","Binomial","5 terms","C","Wald",1000,69,0.069,0.00801492358042171
+"popu2_df25","Binomial","5 terms","C","Working Wald",1000,9,0.009,0.00298646948753876
+"popu2_df25","Binomial","5 terms","C","Working score",1000,10,0.01,0.00314642654451045
+"popu2_df25","Binomial","5 terms","F","Adjusted Wald",1000,6,0.006,0.00244213021765835
+"popu2_df25","Binomial","5 terms","F","Likelihood ratio",1000,0,0,0
+"popu2_df25","Binomial","5 terms","F","Quasi-score",1000,8,0.008,0.00281709069786544
+"popu2_df25","Binomial","5 terms","F","Wald",1000,6,0.006,0.00244213021765835
+"popu2_df25","Binomial","5 terms","F","Working Wald",1000,0,0,0
+"popu2_df25","Binomial","5 terms","F","Working score",1000,0,0,0
+"popu2_df25","Poisson","1 term","C","Likelihood ratio",1000,18,0.018,0.00420428352992516
+"popu2_df25","Poisson","1 term","C","Quasi-score",1000,10,0.01,0.00314642654451045
+"popu2_df25","Poisson","1 term","C","Wald",1000,19,0.019,0.00431729081716764
+"popu2_df25","Poisson","1 term","C","Working Wald",1000,18,0.018,0.00420428352992516
+"popu2_df25","Poisson","1 term","C","Working score",1000,8,0.008,0.00281709069786544
+"popu2_df25","Poisson","1 term","F","Adjusted Wald",1000,8,0.008,0.00281709069786544
+"popu2_df25","Poisson","1 term","F","Likelihood ratio",1000,6,0.006,0.00244213021765835
+"popu2_df25","Poisson","1 term","F","Quasi-score",1000,5,0.005,0.00223047080231955
+"popu2_df25","Poisson","1 term","F","Wald",1000,6,0.006,0.00244213021765835
+"popu2_df25","Poisson","1 term","F","Working Wald",1000,6,0.006,0.00244213021765835
+"popu2_df25","Poisson","1 term","F","Working score",1000,5,0.005,0.00223047080231955
+"popu2_df25","Poisson","5 terms","C","Likelihood ratio",1000,7,0.007,0.00263647491928143
+"popu2_df25","Poisson","5 terms","C","Quasi-score",1000,63,0.063,0.0076831634109916
+"popu2_df25","Poisson","5 terms","C","Wald",1000,77,0.077,0.00843036179532053
+"popu2_df25","Poisson","5 terms","C","Working Wald",1000,7,0.007,0.00263647491928143
+"popu2_df25","Poisson","5 terms","C","Working score",1000,6,0.006,0.00244213021765835
+"popu2_df25","Poisson","5 terms","F","Adjusted Wald",1000,18,0.018,0.00420428352992516
+"popu2_df25","Poisson","5 terms","F","Likelihood ratio",1000,2,0.002,0.00141279864099595
+"popu2_df25","Poisson","5 terms","F","Quasi-score",1000,20,0.02,0.00442718872423573
+"popu2_df25","Poisson","5 terms","F","Wald",1000,24,0.024,0.00483983470792134
+"popu2_df25","Poisson","5 terms","F","Working Wald",1000,2,0.002,0.00141279864099595
+"popu2_df25","Poisson","5 terms","F","Working score",1000,3,0.003,0.00172945077987204
+"popu2_df35","Binomial","1 term","C","Likelihood ratio",1000,12,0.012,0.00344325427466517
+"popu2_df35","Binomial","1 term","C","Quasi-score",1000,10,0.01,0.00314642654451045
+"popu2_df35","Binomial","1 term","C","Wald",1000,12,0.012,0.00344325427466517
+"popu2_df35","Binomial","1 term","C","Working Wald",1000,12,0.012,0.00344325427466517
+"popu2_df35","Binomial","1 term","C","Working score",1000,9,0.009,0.00298646948753876
+"popu2_df35","Binomial","1 term","F","Adjusted Wald",1000,9,0.009,0.00298646948753876
+"popu2_df35","Binomial","1 term","F","Likelihood ratio",1000,8,0.008,0.00281709069786544
+"popu2_df35","Binomial","1 term","F","Quasi-score",1000,7,0.007,0.00263647491928143
+"popu2_df35","Binomial","1 term","F","Wald",1000,8,0.008,0.00281709069786544
+"popu2_df35","Binomial","1 term","F","Working Wald",1000,8,0.008,0.00281709069786544
+"popu2_df35","Binomial","1 term","F","Working score",1000,7,0.007,0.00263647491928143
+"popu2_df35","Binomial","5 terms","C","Likelihood ratio",1000,11,0.011,0.00329833291224521
+"popu2_df35","Binomial","5 terms","C","Quasi-score",1000,44,0.044,0.00648567652600714
+"popu2_df35","Binomial","5 terms","C","Wald",1000,41,0.041,0.00627048642451285
+"popu2_df35","Binomial","5 terms","C","Working Wald",1000,11,0.011,0.00329833291224521
+"popu2_df35","Binomial","5 terms","C","Working score",1000,10,0.01,0.00314642654451045
+"popu2_df35","Binomial","5 terms","F","Adjusted Wald",1000,14,0.014,0.00371537346709587
+"popu2_df35","Binomial","5 terms","F","Likelihood ratio",1000,2,0.002,0.00141279864099595
+"popu2_df35","Binomial","5 terms","F","Quasi-score",1000,22,0.022,0.00463853425124791
+"popu2_df35","Binomial","5 terms","F","Wald",1000,24,0.024,0.00483983470792134
+"popu2_df35","Binomial","5 terms","F","Working Wald",1000,2,0.002,0.00141279864099595
+"popu2_df35","Binomial","5 terms","F","Working score",1000,2,0.002,0.00141279864099595
+"popu2_df35","Poisson","1 term","C","Likelihood ratio",1000,12,0.012,0.00344325427466517
+"popu2_df35","Poisson","1 term","C","Quasi-score",1000,5,0.005,0.00223047080231955
+"popu2_df35","Poisson","1 term","C","Wald",1000,13,0.013,0.00358203852575597
+"popu2_df35","Poisson","1 term","C","Working Wald",1000,9,0.009,0.00298646948753876
+"popu2_df35","Poisson","1 term","C","Working score",1000,3,0.003,0.00172945077987204
+"popu2_df35","Poisson","1 term","F","Adjusted Wald",1000,4,0.004,0.00199599599197994
+"popu2_df35","Poisson","1 term","F","Likelihood ratio",1000,3,0.003,0.00172945077987204
+"popu2_df35","Poisson","1 term","F","Quasi-score",1000,2,0.002,0.00141279864099595
+"popu2_df35","Poisson","1 term","F","Wald",1000,4,0.004,0.00199599599197994
+"popu2_df35","Poisson","1 term","F","Working Wald",1000,3,0.003,0.00172945077987204
+"popu2_df35","Poisson","1 term","F","Working score",1000,2,0.002,0.00141279864099595
+"popu2_df35","Poisson","5 terms","C","Likelihood ratio",1000,10,0.01,0.00314642654451045
+"popu2_df35","Poisson","5 terms","C","Quasi-score",1000,40,0.04,0.00619677335393187
+"popu2_df35","Poisson","5 terms","C","Wald",1000,51,0.051,0.00695693898205238
+"popu2_df35","Poisson","5 terms","C","Working Wald",1000,10,0.01,0.00314642654451045
+"popu2_df35","Poisson","5 terms","C","Working score",1000,7,0.007,0.00263647491928143
+"popu2_df35","Poisson","5 terms","F","Adjusted Wald",1000,14,0.014,0.00371537346709587
+"popu2_df35","Poisson","5 terms","F","Likelihood ratio",1000,3,0.003,0.00172945077987204
+"popu2_df35","Poisson","5 terms","F","Quasi-score",1000,9,0.009,0.00298646948753876
+"popu2_df35","Poisson","5 terms","F","Wald",1000,19,0.019,0.00431729081716764
+"popu2_df35","Poisson","5 terms","F","Working Wald",1000,3,0.003,0.00172945077987204
+"popu2_df35","Poisson","5 terms","F","Working score",1000,3,0.003,0.00172945077987204

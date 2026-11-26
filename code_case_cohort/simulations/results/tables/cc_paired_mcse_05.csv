@@ -1,0 +1,4 @@
+"Alpha","Method_A","Method_B","N_paired","Diff_rate","Paired_MCSE"
+0.05,"Wald","Likelihood ratio",1000,-0.005,0.00331451142492917
+0.05,"Wald","Working score",1000,-0.009,0.00386444484162136
+0.05,"Quasi-score","Working score",1000,-0.006,0.00315815990316734

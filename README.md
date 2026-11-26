@@ -1,7 +1,7 @@
 # Comparing tests in generalised linear models under complex sampling
 
-Code for comparing the null calibration of Wald, quasi-score, working likelihood ratio,
-working Wald, and working score tests (plus Hotelling-adjusted Wald sensitivity checks)
+Code for comparing the null calibration of Wald, Hotelling-adjusted Wald, quasi-score,
+working likelihood ratio, working Wald, and working score tests
 in survey-weighted generalised linear models. All three working tests use
 `lrt.approximation = "saddlepoint"` in the `survey` package.
 
